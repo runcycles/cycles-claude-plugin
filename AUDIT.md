@@ -2,6 +2,8 @@
 
 ## 2026-12-06 — Dependabot dependency review
 
+PR #32 updates minimatch to 11.0.10 in the lockfile.
+
 PR #31 updates the development lockfile to cross-spawn 7.1.2.
 
 ## 2026-12-01 - Dependabot dependency review
