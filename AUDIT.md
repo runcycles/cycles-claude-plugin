@@ -1,5 +1,9 @@
 # Cycles Budget Guard (Claude Code plugin) — Audit
 
+## 2026-12-06 — Dependabot dependency review
+
+PR #31 updates the development lockfile to cross-spawn 7.1.2.
+
 ## 2026-12-01 - Dependabot dependency review
 
 PR #30 updates ESLint to 10.16.0 and aligns Vitest and its V8 coverage provider at 5.1.2. The six Node 22 and 24 test jobs passed on Linux, Windows, and macOS. The Node 22 Linux run reported 97.46% line coverage.
