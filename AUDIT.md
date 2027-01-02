@@ -1,5 +1,15 @@
 # Cycles Budget Guard (Claude Code plugin) — Audit
 
+## 2027-01-02 — Dependabot dependency review
+
+Combines three Dependabot updates, because GitHub's default CodeQL setup does not run on commits that Dependabot pushes and this repository requires its two "Analyze" checks:
+
+- PR #33: `actions/setup-node` 7.1.0 to 7.2.0, still pinned to a commit SHA.
+- PR #34: ESLint 10.16.0 to 10.17.0 (development only).
+- PR #35: minimatch 11.0.10 to 11.0.31 in the lockfile (development only, through ESLint). This fixes GHSA-p9q2-3w37-w9wr.
+
+Runtime hooks and plugin metadata are unchanged. On the combined branch, lint, the metadata check and all 81 tests pass with 97.46% line coverage, and `npm audit` reports no vulnerabilities.
+
 ## 2026-12-06 — Dependabot dependency review
 
 PR #32 updates minimatch to 11.0.10 in the lockfile.
